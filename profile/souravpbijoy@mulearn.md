@@ -70,19 +70,19 @@ I also have smaller projects and experiments on GitHub. Some turn into useful pr
 
 #### IEEE Sahrdaya Student Branch
 
-[![IEEE Sahrdaya Student Branch website](../assets/profiles/souravpbijoy/ieee-sahrdaya.webp)](https://ieeesahrdaya.com)
+[![IEEE Sahrdaya Student Branch website](https://raw.githubusercontent.com/Phloraxx/IEEE-sahrdayaCET/main/public/web.png)](https://ieeesahrdaya.com)
 
 Website and web infrastructure for the IEEE Sahrdaya Student Branch. [Live site](https://ieeesahrdaya.com) · [Repository](https://github.com/Phloraxx/IEEE-sahrdayaCET)
 
 #### VisionHack
 
-[![VisionHack website](../assets/profiles/souravpbijoy/visionhack.webp)](https://visionhack.mulearn.org)
+[![VisionHack website](https://raw.githubusercontent.com/Phloraxx/VisionHack-Landing-Page/main/public/hero.png)](https://visionhack.mulearn.org)
 
 Public-facing website and submission infrastructure for VisionHack. [Live site](https://visionhack.mulearn.org) · [Repository](https://github.com/Phloraxx/VisionHack-Landing-Page)
 
 #### μLearn SahrdayaCET
 
-[![μLearn SahrdayaCET website](../assets/profiles/souravpbijoy/mulearn-sahrdaya.webp)](https://mulearnscet.in)
+[![μLearn SahrdayaCET website](https://raw.githubusercontent.com/Phloraxx/MuLearn-Scet-Webpage/master/docs/readme/hero.webp)](https://mulearnscet.in)
 
 Campus μLearn website and community infrastructure. [Live site](https://mulearnscet.in) · [Repository](https://github.com/Phloraxx/MuLearn-Scet-Webpage)
 
@@ -153,8 +153,4 @@ I don't have one framework or job title that I want to build my entire career ar
 
 #### Profile Card:
 
-<img
-  src="https://mulearn.org/embed/rank/souravpbijoy@mulearn"
-  width="400"
-  alt="Sourav P Bijoy μLearn profile card">
-</img>
+<img src="https://mulearn.org/embed/rank/souravpbijoy@mulearn" alt="Sourav P Bijoy μLearn profile card">
