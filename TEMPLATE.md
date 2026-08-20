@@ -3,66 +3,67 @@
 
 ### About Me
 
-> Who are you, what do you build or create, and what brought you to μFIFA? Tell us about your field, your work at your institution or organisation, and what you're here to prove on the pitch. If you're just starting out, tell us what excites you and what you want to become. *(Minimum 200 characters)*
+>i am Safin Alex,i wanna  build and  create a software for beginners to train the programming language for free with a ai for helping the user, The team and the community made me bring into μFIFA? I am AIML student in Marian Engineering College KAzhakottom TVMi just wanna showcase my small coding skill and ability to understand a given code  i am  just starting out, i am excited abt the community and collaboration from everyone and i wanna become a software developer and i am crazy abt tech and all that genre of things *
 
 ---
 
 ## ⚽ FIFA World Cup Corner
 
-*Your fan card. Tell us who you ride with, what you know about the beautiful game, and what you expect from this year's tournament.*
+*I am french fan .I am into them his play and the loser final OMG Mbappe jusy prove age is nothing and vozinha(Cape verde btw
+)too OMG superb tournment i liked loser final rather than finals .*
 
 #### My Nation & Why:
 
-- Which FIFA Nation are you representing in μFIFA, and why did you pick them?
-- Is it legacy, tactics, a player you love, or pure loyalty? Tell the story.
-
+- I choose France they play well and i am big fan of mbappe i like his playstyle and i record he achieved during this childhood i wanna achieve more like that not in football but in my tech field that my motivation
 #### Supporting Team in the Real World Cup 2026:
 
 - Which team are you backing in the actual FIFA World Cup 2026?
-- Are they the same as your μFIFA Nation, or do you split loyalties?
+- 
 
 #### All-Time Favourite Player:
 
-- Who is your all-time favourite footballer and why?
-- What about their game or story resonates with you?
+That will be CR7
+-childhood hard and difficulties and his comeback thats my motivation 
 
 #### Best Player Right Now:
 
-- Who do you think is the best player in the world at this moment?
-- Make your case.
+Mbappe ofc
 
 #### Past World Cup Memories:
-
-- What's your most memorable FIFA World Cup moment? A match, a goal, a heartbreak, or an upset?
-- Where were you when it happened?
+Last world cup Messi made it a whole another level
 
 #### 2026 Predictions:
 
 - Who wins the FIFA World Cup 2026?
+- Spain
 - Dark horse team to watch?
+Cape verde
 - Player who will define this tournament?
+- Vozinha
 - Which match are you most looking forward to?
+- Btw fifa already finished when i am writing this 
 
 #### μFIFA World Cup 2026 - Tournament Goals:
 
 - What do you want to achieve in μFIFA by the time the final whistle blows?
+- TO master all the skill i love and i am interested and i trust this media will help for the roadmap and the skills i need 
 - What will you have built, learned, or contributed that you didn't have before?
+- i havent done anything yet but i curious have a team and idea to be a part in 
 
 ---
 
 ## 🏅 Portfolio Highlights
 
-> No portfolio yet? That's fine. μFIFA is where you build one. Fill in what you have, even if it's just an idea, a plan, or something you're currently learning.
+> No portfolio yet? That's fine. μFIFA is where you build one. Fill in what you have, even if it's just an idea, a plan, or something you're currently learning. I am learning java and python
 
 #### History of Open Source and Collaborative Contributions:
 
-- Share open-source projects you've contributed to: your own repos, contributions to popular projects, or collaborative proof-of-work on μLearn initiatives.
-- *If you're just starting:* mention a project you're planning to open-source, or a repo you've been studying and want to contribute to.
-
+-Mil
 #### History of Community Engagement:
 
 - Describe your engagement in technical or creative communities: Discord servers, forums, hackathons, campus clubs, μLearn programs, or any space where you've shown up and contributed consistently.
-- *If you're just starting:* mention a community you've recently joined or an event you attended. Showing up counts.
+- Superb user friendly i bot is helped me alot to understand whts going on thanks for the team for that 
+- *If you're just starting:* mention a community you've recently joined or an event you attended. Showing up counts. i just started today only lets see by having this community
 
 #### Domain Profiles:
 
@@ -76,6 +77,7 @@
 #### Tools, Workflows & Automations:
 
 - What tools do you rely on day-to-day, across AI, design, productivity, hardware, or creative workflows?
+Python and Claude code, i have no idea abt wht i have to do tho
 - Examples: AI assistants, no-code platforms, custom scripts, design toolkits, automation pipelines, hardware setups, personal systems.
 - *If you're just starting:* list tools you're currently learning or curious about. What you want to get good at is just as valid.
 
@@ -87,23 +89,22 @@
 
 #### Education and Proof of Work:
 
-- Mention your current degree, institution, and any relevant certifications or courses completed.
-- Add links to your GitHub and LinkedIn profiles.
+i am just a new guy in AIML 
 
 #### History of Leadership:
-
-- Describe leadership roles you've held - in student clubs, μLearn programs, college committees, community initiatives, or professional settings.
-- *If you're just starting:* describe a situation where you took initiative, organised something, or helped others. Leadership doesn't need a title.
+in student clubs, , college committees, community initiatives,
+- 
 
 #### Networking:
 
-- How do you connect with people across disciplines and institutions? Describe collaborations, partnerships, or cross-functional teams you've been part of.
-- *If you're just starting:* who do you want to connect with during μFIFA, and what kind of collaborations are you hoping to find?
+i wanna connect with coding hackthons and social public interaction media 
 
 #### Career Plan:
 
 - **Immediate:** What are you working on or planning to do in the next 6-12 months?
+to acheive coding skill 
 - **Long-term:** Where do you want to take your skills, and how does μFIFA help you get there?
+i still dont knwo how ufifa will help me but i need leadership management communication and tech skill
 
 ---
 
